@@ -1,0 +1,20 @@
+{
+  "name": "endless-runner",
+  "version": "1.0.0",
+  "description": "A 3D Endless Runner game prototype using Three.js and Vite.",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.152.2"
+  },
+  "devDependencies": {
+    "vite": "^4.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
